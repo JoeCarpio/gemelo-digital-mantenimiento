@@ -1,0 +1,194 @@
+{
+ "evaluacion": [
+  {
+   "politica": "Correctiva (hasta el fallo)",
+   "coste_por_ciclo": 1007.664,
+   "fallos_por_1000": 4.745,
+   "planificadas_por_1000": 0.0,
+   "vida_desp_media": 0.0,
+   "disponibilidad_%": 87.474,
+   "vida_util_media": 210.785,
+   "coste_total_MUSD": 88.137,
+   "familia": NaN
+  },
+  {
+   "politica": "Predictiva (μ ≤ 12)",
+   "coste_por_ciclo": 178.69,
+   "fallos_por_1000": 0.019,
+   "planificadas_por_1000": 4.993,
+   "vida_desp_media": 11.098,
+   "disponibilidad_%": 97.994,
+   "vida_util_media": 199.54,
+   "coste_total_MUSD": 17.51,
+   "familia": "predictiva"
+  },
+  {
+   "politica": "Preventiva (cada 130 ciclos)",
+   "coste_por_ciclo": 287.031,
+   "fallos_por_1000": 0.14,
+   "planificadas_por_1000": 7.4,
+   "vida_desp_media": 76.913,
+   "disponibilidad_%": 96.808,
+   "vida_util_media": 132.623,
+   "coste_total_MUSD": 27.785,
+   "familia": "preventiva"
+  },
+  {
+   "politica": "Predictiva robusta (μ−0.5σ ≤ 10)",
+   "coste_por_ciclo": 178.43,
+   "fallos_por_1000": 0.022,
+   "planificadas_por_1000": 4.97,
+   "vida_desp_media": 10.254,
+   "disponibilidad_%": 98.0,
+   "vida_util_media": 200.311,
+   "coste_total_MUSD": 17.486,
+   "familia": "robusta k=0.5"
+  },
+  {
+   "politica": "Predictiva robusta (μ−1σ ≤ 10)",
+   "coste_por_ciclo": 178.177,
+   "fallos_por_1000": 0.013,
+   "planificadas_por_1000": 5.018,
+   "vida_desp_media": 11.81,
+   "disponibilidad_%": 98.004,
+   "vida_util_media": 198.803,
+   "coste_total_MUSD": 17.462,
+   "familia": "robusta k=1"
+  },
+  {
+   "politica": "Predictiva robusta (μ−1.5σ ≤ 8)",
+   "coste_por_ciclo": 177.979,
+   "fallos_por_1000": 0.016,
+   "planificadas_por_1000": 4.994,
+   "vida_desp_media": 11.017,
+   "disponibilidad_%": 98.006,
+   "vida_util_media": 199.623,
+   "coste_total_MUSD": 17.443,
+   "familia": "robusta k=1.5"
+  },
+  {
+   "politica": "Predictiva robusta (μ−2σ ≤ 8)",
+   "coste_por_ciclo": 178.997,
+   "fallos_por_1000": 0.01,
+   "planificadas_por_1000": 5.059,
+   "vida_desp_media": 13.217,
+   "disponibilidad_%": 97.994,
+   "vida_util_media": 197.306,
+   "coste_total_MUSD": 17.54,
+   "familia": "robusta k=2"
+  },
+  {
+   "politica": "Oráculo sin margen",
+   "coste_por_ciclo": 291.324,
+   "fallos_por_1000": 0.71,
+   "planificadas_por_1000": 4.048,
+   "vida_desp_media": 1.0,
+   "disponibilidad_%": 96.428,
+   "vida_util_media": 210.2,
+   "coste_total_MUSD": 28.077,
+   "familia": NaN
+  }
+ ],
+ "mejora": {
+  "politica_recomendada": "Predictiva robusta (μ−1.5σ ≤ 8)",
+  "coste_recomendada": 178.0,
+  "ahorro_vs_correctiva_%": 82.3,
+  "ahorro_vs_preventiva_optima_%": 38.0,
+  "delta_disponibilidad_vs_correctiva_pp": 10.53,
+  "delta_disponibilidad_vs_preventiva_pp": 1.2,
+  "reduccion_vida_desperdiciada_vs_preventiva_%": 85.7,
+  "ahorro_anual_vs_correctiva_USD": 5161000.0,
+  "ciclos_operados_extra_anio_vs_correctiva": 769.0,
+  "ahorro_anual_vs_preventiva_optima_USD": 755000.0,
+  "ciclos_operados_extra_anio_vs_preventiva_optima": 87.0
+ },
+ "zona": {
+  "predictiva": [
+   10.0,
+   22.0
+  ],
+  "preventiva": [
+   120.0,
+   130.0
+  ],
+  "robusta k=0.5": [
+   10.0,
+   20.0
+  ],
+  "robusta k=1": [
+   10.0,
+   18.0
+  ],
+  "robusta k=1.5": [
+   8.0,
+   16.0
+  ],
+  "robusta k=2": [
+   8.0,
+   14.0
+  ]
+ },
+ "cv": {
+  "pliegues": [
+   {
+    "pliegue": 1,
+    "epocas": 16,
+    "RMSE": 13.8,
+    "MAE": 11.17,
+    "NASA_score": 11998.2,
+    "sesgo": -2.68
+   },
+   {
+    "pliegue": 2,
+    "epocas": 24,
+    "RMSE": 13.93,
+    "MAE": 10.54,
+    "NASA_score": 12060.8,
+    "sesgo": -2.22
+   },
+   {
+    "pliegue": 3,
+    "epocas": 23,
+    "RMSE": 19.26,
+    "MAE": 14.53,
+    "NASA_score": 32037.3,
+    "sesgo": -9.41
+   },
+   {
+    "pliegue": 4,
+    "epocas": 23,
+    "RMSE": 14.29,
+    "MAE": 11.4,
+    "NASA_score": 14299.5,
+    "sesgo": -4.33
+   },
+   {
+    "pliegue": 5,
+    "epocas": 18,
+    "RMSE": 15.78,
+    "MAE": 12.21,
+    "NASA_score": 15413.3,
+    "sesgo": -5.97
+   }
+  ],
+  "RMSE_medio": 15.41,
+  "RMSE_desv": 2.29,
+  "MAE_medio": 11.97,
+  "nota": "Métricas sobre TODOS los ciclos de los motores fuera de pliegue (RUL real recortado a 125)",
+  "cobertura_IC95_%": 81.9
+ },
+ "fase3": {
+  "FD001": {
+   "RMSE": 13.25,
+   "MAE": 9.7,
+   "NASA_score": 363.5,
+   "sesgo": 2.07
+  },
+  "FD003": {
+   "RMSE": 13.17,
+   "MAE": 9.48,
+   "NASA_score": 328.0,
+   "sesgo": -1.12
+  }
+ }
+}
